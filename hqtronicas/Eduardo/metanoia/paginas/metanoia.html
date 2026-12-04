@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>METANOIA</title>
+<style>
+  body {
+    margin: 0;
+    background: #000;
+    overflow: hidden;
+  }
+  #botoes {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background: #111;
+    z-index: 10;
+  }
+  #botoes button {
+    font-size: 18px;
+    padding: 4px 16px;
+    cursor: pointer;
+  }
+  #normal {
+    position: absolute;
+    top: 50px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #normal img {
+    max-width: 100%;
+    max-height: 100%;
+  }
+  #horizontal {
+    position: absolute;
+    top: 50px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    cursor: grab;
+  }
+  #horizontal img {
+    height: 100%;
+    flex-shrink: 0;
+  }
+  #tira {
+    display: flex;
+    height: 100%;
+  }
+</style>
+</head>
+<body>
+
+<div id="botoes">
+  <button onclick="voltar()">&lt;</button>
+  <button onclick="avancar()">&gt;</button>
+</div>
+
+<div id="normal"><img id="imagem"></div>
+
+<div id="horizontal"><div id="tira"></div></div>
+
+
+<script>
+var paginas = [
+  "capas/capa.png",
+
+  "capas/cap_1.png",
+  "cap_1/1.png",
+  "cap_1/2.png",
+  "cap_1/3.png",
+  "cap_1/4.png",
+
+  "capas/cap_2.png",
+  "cap_2/pag_1.png",
+  "cap_2/pag_2.png",
+  "cap_2/pag_3.png",
+  "cap_2/pag_4.png",
+  [
+    "cap_2/pag_5.png",
+    "cap_2/pag_5-1.png"
+  ]
+];
+
+var atual = 0;
+
+var normal = document.getElementById("normal");
+var horizontal = document.getElementById("horizontal");
+var tira = document.getElementById("tira");
+
+function mostrar() {
+  var p = paginas[atual];
+
+  if (Array.isArray(p)) {
+    normal.style.display = "none";
+    horizontal.style.display = "block";
+    tira.innerHTML = "";
+    for (var i = 0; i < p.length; i++) {
+      var img = document.createElement("img");
+      img.src = p[i];
+      img.draggable = false;
+      tira.appendChild(img);
+    }
+    horizontal.scrollLeft = 0;
+  } else {
+    horizontal.style.display = "none";
+    normal.style.display = "flex";
+    document.getElementById("imagem").src = p;
+  }
+}
+
+function avancar() {
+  if (atual < paginas.length - 1) {
+    atual++;
+    mostrar();
+  }
+}
+
+function voltar() {
+  if (atual > 0) {
+    atual--;
+    mostrar();
+  }
+}
+
+normal.onclick = avancar;
+document.onkeydown = function(e) {
+  if (e.key == "ArrowRight") avancar();
+  if (e.key == "ArrowLeft") voltar();
+};
+
+var arrastando = false;
+var inicioX = 0;
+var inicioScroll = 0;
+
+horizontal.onmousedown = function(e) {
+  arrastando = true;
+  inicioX = e.clientX;
+  inicioScroll = horizontal.scrollLeft;
+};
+window.onmouseup = function() {
+  arrastando = false;
+};
+window.onmousemove = function(e) {
+  if (arrastando) {
+    horizontal.scrollLeft = inicioScroll - (e.clientX - inicioX);
+  }
+};
+
+horizontal.onwheel = function(e) {
+  horizontal.scrollLeft += e.deltaY;
+};
+
+mostrar();
+</script>
+</body>
+</html>

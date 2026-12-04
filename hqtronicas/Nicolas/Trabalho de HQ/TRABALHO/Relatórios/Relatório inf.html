@@ -1,0 +1,185 @@
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>
+            Relatório
+        </title>
+        <link rel="stylesheet" href="relatinside.css">
+    </head>
+
+    <body>
+        <center>
+            <p>RELATÓRIO DO TRABALHO DOS GUILHERMES</p>
+
+            <p>SEGUNDA ETAPA - INTRODUÇÃO À INFORMÁTICA:</p>
+
+            <p>HTML - Quadrinhos:</p>
+
+            <p>Nos quadrinhos, eu utilizei um HTML mais simples, utilizei para colocar a imagem do quadrinho, e também utilizei textos de hyperlinks, usando "próximo" para próxima página e "voltar" para voltar à página anterior. Na cena 5, eu tentei utilizar um hyperlink em determinada área da imagem, queria que a região selecionada levasse para um link do spotify, no entanto, pela diferença de resolução e navegadores o local do link ficava quebrado, então decidi descartar essa ideia, mas eu gostaria muito de usar.</p>
+
+            <p>As configurações de imagem, texto foram todas feitas em CSS, por isso o HTML ficou mais simples e sem muita coisa, irei mostrar um exemplo do código em HTML da cena 2:</p>
+
+            <p>-------------------------------------------------------</p>
+
+        </center>
+
+            <pre>
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset="utf-8"&gt;
+        &lt;title&gt;
+            Segunda Cena
+        &lt;/title&gt;
+        &lt;link rel="stylesheet" href="Site Config.css"&gt;
+    &lt;/head&gt;
+
+    &lt;body&gt;
+        &lt;img src="../1/2 Cena cam.png" class="Quadrinho_pe"&gt;
+
+        &lt;p class="canto"&gt;
+            &lt;a href="Terceira cena.html" style="color: rgb(0, 0, 0);"&gt;
+            Próximo
+            &lt;/a&gt;
+        &lt;/p&gt;
+
+        &lt;p class="outrocanto"&gt;
+            &lt;a href="Site.html" style="color: rgb(0, 0, 0);"&gt;
+                Voltar
+            &lt;/a&gt;
+        &lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+        
+            </pre>
+
+        <center>
+
+            <p>-------------------------------------------------------</p>
+
+            <p>HTML - Página inicial:</p>
+
+            <p>Na página inicial/Index o código também foi pequeno e simples, fiz dois botões de imagem inspirados em undertale, com "Quadrinhos" para ir aos quadrinhos e "Relatório" para ir aos relatórios e uma imagem de um "Liminal Spaces", já as configurações de posições e texto estão no CSS. Irei mostrar o código em HTML da página inicial:</p>
+
+            <p>-------------------------------------------------------</p>
+        </center>
+
+            <pre>
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;title&gt;
+            Start
+        &lt;/title&gt;
+        &lt;link rel="stylesheet" href="start.css"&gt;
+    &lt;/head&gt;
+
+    &lt;body&gt;
+        &lt;a href="Cenas/Site.html"&gt;
+        &lt;img src="Index/1.png" class="menina"">
+        &lt;/a&gt;
+
+        &lt;a href="Cenas/Site.html"&gt;
+        &lt;img src="Index/2.png" class="texto"">
+        &lt;/a&gt;
+
+        &lt;p class="outrocanto"&gt;
+            &lt;a href="Relatório.html" style="color: aliceblue;"&gt;
+                Relatório
+            &lt;/a&gt;
+        &lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+            </pre>
+        <center>
+
+            <p>-------------------------------------------------------</p>
+
+            <p>CSS - Quadrinhos:</p>
+
+            <p>Quando programo, eu gosto muito de criar várias variáveis, então fiz a mesma coisa com o CSS, criando classes! Usei o CSS para organizar os quadrinhos, textos e também o background da página. Dentro do CSS usei o Body{} para colocar uma imagem de fundo, e também usei o "display: flex;" para organizar melhor os elementos da página. Criei duas classes para os quadrinhos, classe .Quadrinho (Utilizei para quadrinhos na horizontal, deixando-os com "width: 100%;", pois achei que ficou bom, mas infelizmente para os celulares a experiência não será tão satisfatória quanto em um computador), classe .Quadrinho_pe (Essa classe foi utilizada para quadrinhos na vertical, também deixando-os em "width: 100%;", pois também achei que ficou interessante), não tinha a necessidade de criar duas variáveis para a mesma coisa, mas gostei de fazer.</p>
+
+            <p>para os textos foi a parte mais difícil e chata do CSS dos quadrinhos, mas também foi a parte mais divertida de aprender, eu criei duas classes: .canto (para colocar o texto no canto inferior direito) e .outrocanto (para deixar o texto no canto inferior esquerdo), para essas classes eu utilizei as fontes: "Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;", e também descobri que tem como deixa-los fixos na tela utilizando "position: fixed;", achei que deu efeito legal no quadrinho, também deixei os textos na cor preta, mas como eles são hyperlinks no HTML, eu mudei a cor deles pelo HTML mesmo, deixar os textos em determinadas posições também foi difícil, mas no fim era algo muito básico. O CSS feito para os quadrinhos ficou assim:</p>
+
+            <p>-------------------------------------------------------</p>
+        </center>
+
+            <pre>
+body {
+    background-image: url(back.jpg);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.Quadrinho {
+    width: 100%;
+}
+
+.Quadrinho_pe {
+    width: 100%;
+}
+
+.canto {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: fixed;
+    bottom: 14px;
+    right: 16px;
+    color: black;
+}
+
+.outrocanto {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: fixed;
+    bottom: 14px;
+    left: 16px;
+    color: black;
+}
+            </pre>
+        <center>
+
+            <p>-------------------------------------------------------</p>
+
+            <p>CSS - Página inicial:</p>
+
+            <p>O CSS da página foi feito utilizando poucos elementos, pois como era para a página inicial, não era necessária muita coisa, eu fiz uma classe "botao" para confirmar a posição e tamanho dos botões, tentando deixar mais organizado. Criei uma classe chamada "text" para organizar o tamanho do texto, sua cor e sua fonte. O Body{} do CSS foi feito para colocar uma imagem do fundo, não teve muitas funções. O CSS feito para a página inicial ficou assim:</p>
+
+            <p>-------------------------------------------------------</p>
+        </center>
+
+            <pre>
+body {
+    background-image: url(Index/back.jpg);
+}
+
+.botao {
+    align-items: end;
+    width: 300px;
+    height: 70px;
+}
+
+.text {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:aliceblue;
+    font-size: 110px;
+}
+
+            </pre>
+
+        <center>
+
+            <p>-------------------------------------------------------</p>
+
+            <p>Considerações finais:</p>
+
+            <p>Gostei muito do trabalho, algo diferente, mas divertido! Sendo honesto, eu gostaria de ter feito algo melhor, mas por conta do tempo e das provas eu não consegui fazer algo muito produzido, mas eu gostei do resultado, consegui fazer um código legal e aprendi algumas coisas sobre posições, entidades para não bugar o relatório, fui passar o código para o relatório no vscode e ficou todo bugado! e também aprendi a manter espaços e quebra de linhas com o &lt;pre&gt;. Infelizmente não consegui fazer ficar bonito para celulares, talvez apenas a página inicial, os quadrinhos ficarão semelhantes ao Diário de Virginia.</p>
+
+            <p>Espero que goste do trabalho!</p>
+
+            <p>- Nicolas Miguel de Oliveira Silva - 1 Ano TINFEM</p>
+
+            <p><a href="Relatório.html" style="color: rgb(0, 0, 0);">VOLTAR</a></p>
+
+        </center>
+        
+    </body>
+</html>

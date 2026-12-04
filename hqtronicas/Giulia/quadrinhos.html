@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>O Jogo do Poder</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+/* HISTÓRIA */
+#historia img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.final {
+    background: #450000;
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.botao {
+    display: inline-block;
+    background: #b00000;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background: #750000;
+}
+
+/* RELATÓRIO */
+#relatorio {
+    display: none;
+    background: #f5eeee;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.conteudo {
+    background: white;
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    line-height: 1.7;
+    color: #292020;
+}
+
+h1 {
+    color: #850000;
+    text-align: center;
+}
+
+h2 {
+    color: #850000;
+    margin-top: 25px;
+}
+
+.voltar {
+    display: block;
+    width: fit-content;
+    margin: 30px auto 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PÁGINA DA HISTÓRIA -->
+
+<div id="historia">
+
+    <img src="quadrinho1.jpeg" alt="Quadrinho 1">
+    <img src="quadrinho2.jpeg" alt="Quadrinho 2">
+    <img src="quadrinho3.jpeg" alt="Quadrinho 3">
+    <img src="quadrinho4.jpeg" alt="Quadrinho 4">
+    <img src="quadrinho5.jpeg" alt="Quadrinho 5">
+    <img src="quadrinho6.jpeg" alt="Quadrinho 6">
+    <img src="quadrinho7.jpeg" alt="Quadrinho 7">
+    <img src="quadrinho8.jpeg" alt="Quadrinho 8">
+    <img src="quadrinho9.jpeg" alt="Quadrinho 9">
+
+    <div class="final">
+        <button class="botao" onclick="abrirRelatorio()">
+            VER RELATÓRIO
+        </button>
+    </div>
+
+</div>
+
+<!-- PÁGINA DO RELATÓRIO -->
+
+<div id="relatorio">
+
+    <div class="conteudo">
+
+        <h1>RELATÓRIO – O JOGO DO PODER</h1>
+
+        <p><strong>Disciplina:</strong> Introdução à Informática e Artes</p>
+
+        <p><strong>Professores:</strong> Akira e Guilherme</p>
+
+        <p><strong>Alunas:</strong><br>
+        Giulia Sthefany Neznek<br>
+        Ana Flávia Furtunato</p>
+
+        <h2>1. Introdução</h2>
+
+        <p>
+        O trabalho foi desenvolvido com o objetivo de criar uma história
+        em quadrinhos em formato de site, utilizando HTML. A proposta foi
+        inspirada na obra <em>The System</em>, de Peter Kuper, que apresenta
+        reflexões sobre a sociedade e os problemas presentes no sistema
+        em que vivemos.
+        </p>
+
+        <p>
+        A partir dessa inspiração, criamos a história
+        <strong>O Jogo do Poder</strong>, que aborda a disputa pelo poder,
+        pelo dinheiro e pelo controle da sociedade, mostrando como essas
+        atitudes podem prejudicar principalmente as pessoas comuns.
+        </p>
+
+        <h2>2. Desenvolvimento da história</h2>
+
+        <p>
+        A história se passa em uma cidade onde duas pessoas disputam o
+        domínio: um gangster e uma vilã. Os dois personagens acreditam
+        que precisam controlar tudo e impor suas próprias regras.
+        </p>
+
+        <p>
+        Enquanto eles disputam o poder, uma moradora da cidade percebe
+        que as pessoas comuns são as que mais sofrem com essa situação.
+        Ela tenta mostrar aos dois que, enquanto estão preocupados em
+        vencer um ao outro, não percebem os problemas que acontecem
+        ao redor.
+        </p>
+
+        <p>
+        Com o passar da história, os personagens começam a perceber
+        que o problema não está apenas na disputa entre eles, mas também
+        no próprio sistema, que permite que poucas pessoas tenham tanto
+        controle sobre a vida de muitas outras.
+        </p>
+
+        <h2>3. Relação com a sociedade brasileira e os estereótipos</h2>
+
+        <p>
+        A história apresenta uma crítica a problemas que também podem
+        ser observados na sociedade brasileira, como a desigualdade
+        social, a concentração de poder e a diferença entre as pessoas
+        que possuem influência e aquelas que acabam sendo prejudicadas
+        pelas decisões dos mais poderosos.
+        </p>
+
+        <p>
+        Também utilizamos estereótipos na construção dos personagens.
+        O gangster representa uma figura associada ao poder, à autoridade
+        e ao controle. A vilã representa a ambição e a vontade de conquistar
+        o domínio. Já a moradora representa as pessoas comuns, que muitas
+        vezes não têm voz nas decisões que afetam suas vidas.
+        </p>
+
+        <p>
+        Esses personagens ajudam a mostrar como a aparência e os papéis
+        sociais podem influenciar a maneira como enxergamos as pessoas.
+        Porém, a história também mostra que, mesmo sendo diferentes,
+        os dois personagens poderosos acabam cometendo o mesmo erro:
+        pensar somente em si mesmos.
+        </p>
+
+        <h2>4. Relação com a obra The System, de Peter Kuper</h2>
+
+        <p>
+        A inspiração em <em>The System</em>, de Peter Kuper, está
+        principalmente na crítica ao funcionamento da sociedade e na
+        reflexão sobre como as ações de algumas pessoas podem afetar
+        muitas outras.
+        </p>
+
+        <p>
+        Assim como a obra utilizada como referência, nosso quadrinho
+        procura mostrar que os problemas sociais não acontecem de forma
+        isolada. Eles fazem parte de um sistema que influencia a vida
+        de diferentes grupos da população.
+        </p>
+
+        <p>
+        A mensagem principal é que o poder não deve ser utilizado apenas
+        para benefício próprio, pois suas consequências atingem toda
+        a sociedade.
+        </p>
+
+        <h2>5. Processo de criação</h2>
+
+        <p>
+        Para desenvolver o trabalho, primeiro pensamos no tema principal
+        da história: a disputa pelo poder e suas consequências. Depois,
+        organizamos os personagens, os cenários e os diálogos para
+        construir uma sequência que apresentasse o problema e
+        desenvolvesse uma reflexão sobre ele.
+        </p>
+
+        <p>
+        A história foi dividida em nove partes, organizadas em ordem
+        para facilitar o entendimento do leitor. Também utilizamos
+        elementos visuais, como balões de fala, cenários, cores e
+        expressões dos personagens, para transmitir as ideias.
+        </p>
+
+        <p>
+        Na parte de informática, o projeto foi organizado em formato
+        de site, utilizando HTML para estruturar as páginas e CSS
+        para trabalhar a aparência e a organização dos quadrinhos.
+        </p>
+
+        <h2>6. Conclusão</h2>
+
+        <p>
+        Com esse trabalho, conseguimos refletir sobre como a busca
+        pelo poder e pelo dinheiro pode prejudicar a sociedade.
+        A história mostra que, enquanto algumas pessoas disputam
+        o controle, muitas outras acabam sofrendo as consequências.
+        </p>
+
+        <p>
+        Também entendemos que os estereótipos influenciam a maneira
+        como enxergamos os personagens e os diferentes grupos sociais.
+        A principal mensagem do quadrinho é que precisamos olhar além
+        dos interesses individuais e perceber que nossas atitudes
+        podem afetar a vida de muitas pessoas.
+        </p>
+
+        <p><strong>O sistema é maior do que qualquer pessoa.</strong></p>
+
+        <button class="botao voltar" onclick="voltarHistoria()">
+            VOLTAR À HISTÓRIA
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+function abrirRelatorio() {
+    document.getElementById("historia").style.display = "none";
+    document.getElementById("relatorio").style.display = "block";
+    window.scrollTo(0, 0);
+}
+
+function voltarHistoria() {
+    document.getElementById("relatorio").style.display = "none";
+    document.getElementById("historia").style.display = "block";
+    window.scrollTo(0, 0);
+}
+
+</script>
+
+</body>
+</html>

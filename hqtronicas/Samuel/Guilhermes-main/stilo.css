@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #000; /* Fundo preto para as bordas que sobrarem */
+}
+
+/* CONTAINER PRINCIPAL */
+.galeria-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.galeria {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.galeria::-webkit-scrollbar {
+  display: none;
+}
+
+/* CADA ITEM */
+.item {
+  flex: 0 0 100vw;
+  height: 100vh;
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* AQUI ESTÁ A MÁGICA PARA MOSTRAR A IMAGEM INTEIRA */
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /*Eu sou foda!!! */
+  display: block;
+}
+
+/* BOTÕES DE NAVEGAÇÃO */
+.btn-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 30px;
+  padding: 15px 20px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.btn-nav:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.btn-esquerda {
+  left: 20px;
+}
+
+.btn-direita {
+  right: 20px;
+}

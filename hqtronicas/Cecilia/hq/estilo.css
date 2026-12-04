@@ -1,0 +1,19 @@
+body 
+{
+    background-color: #000000;
+}
+a:link {
+  color: #ffffff; /* Não visitado */
+}
+
+a:visited {
+  color: #ffffff; /* Já visitado */
+}
+
+a:hover {
+  color: #0906b4; /* Mouse em cima */
+}
+
+a:active {
+  color: #180291; /* Sendo clicado */
+}

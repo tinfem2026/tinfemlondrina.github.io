@@ -1,0 +1,133 @@
+RELATÓRIO DO TRABALHO DOS GUILHERMES
+
+SEGUNDA ETAPA - INTRODUÇÃO À INFORMÁTICA:
+
+HTML - Quadrinhos:
+
+Nos quadrinhos, eu utilizei um HTML mais simples, utilizei para colocar a imagem do quadrinho, e também utilizei textos de hyperlinks, usando "próximo" para próxima página e "voltar" para voltar à página anterior. Na cena 5, eu tentei utilizar um hyperlink em determinada área da imagem, queria que a região selecionada levasse para um link do spotify, no entanto, pela diferença de resolução e navegadores o local do link ficava quebrado, então decidi descartar essa ideia, mas eu gostaria muito de usar.
+
+As configurações de imagem, texto foram todas feitas em CSS, por isso o HTML ficou mais simples e sem muita coisa, irei mostrar um exemplo do código em HTML da cena 2:
+-------------------------------------------------------
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>
+            Segunda Cena
+        </title>
+        <link rel="stylesheet" href="Site Config.css">
+    </head>
+
+    <body>
+        <img src="../1/2 Cena cam.png" class="Quadrinho_pe">
+
+        <p class="canto">
+            <a href="Terceira cena.html" style="color: rgb(0, 0, 0);">
+            Próximo
+            </a>
+        </p>
+
+        <p class="outrocanto">
+            <a href="Site.html" style="color: rgb(0, 0, 0);">
+                Voltar
+            </a>
+        </p>
+    </body>
+</html>
+-------------------------------------------------------
+
+HTML - Página inicial:
+
+Na página inicial/Index o código também foi pequeno e simples, pois apenas utilizei a imagem da menina, imagem de texto e um fundo para fazer. Toda configuração de posição e tamanho também foi feita toda em CSS. Irei mostrar o código em HTML da página inicial:
+-------------------------------------------------------
+<html>
+    <head>
+        <title>
+            Start
+        </title>
+        <link rel="stylesheet" href="start.css">
+    </head>
+
+    <body>
+        <img src="Index/1.png" class="menina"">
+
+        <a href="Cenas/Site.html">
+        <img src="Index/2.png" class="texto"">
+        </a>
+    </body>
+</html>
+
+-------------------------------------------------------
+
+CSS - Quadrinhos:
+
+Quando programo, eu gosto muito de criar várias variáveis, então fiz a mesma coisa com o CSS, criando classes! Usei o CSS para organizar os quadrinhos, textos e também o background da página. Dentro do CSS usei o Body{} para colocar uma imagem de fundo, e também usei o "display: flex;" para organizar melhor os elementos da página. Criei duas classes para os quadrinhos, classe .Quadrinho (Utilizei para quadrinhos na horizontal, deixando-os com "width: 100%;", pois achei que ficou bom, mas infelizmente para os celulares a experiência não será tão satisfatória quanto em um computador), classe .Quadrinho_pe (Essa classe foi utilizada para quadrinhos na vertical, também deixando-os em "width: 100%;", pois também achei que ficou interessante), não tinha a necessidade de criar duas variáveis para a mesma coisa, mas gostei de fazer.
+
+para os textos foi a parte mais difícil e chata do CSS dos quadrinhos, mas também foi a parte mais divertida de aprender, eu criei duas classes: .canto (para colocar o texto no canto inferior direito) e .outrocanto (para deixar o texto no canto inferior esquerdo), para essas classes eu utilizei as fontes: "Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;", e também descobri que tem como deixa-los fixos na tela utilizando "position: fixed;", achei que deu efeito legal no quadrinho, também deixei os textos na cor preta, mas como eles são hyperlinks no HTML, eu mudei a cor deles pelo HTML mesmo, deixar os textos em determinadas posições também foi difícil, mas no fim era algo muito básico. O CSS feito para os quadrinhos ficou assim:
+-------------------------------------------------------
+body {
+    background-image: url(back.jpg);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.Quadrinho {
+    width: 100%;
+}
+
+.Quadrinho_pe {
+    width: 100%;
+}
+
+.canto {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: fixed;
+    bottom: 14px;
+    right: 16px;
+    color: black;
+}
+
+.outrocanto {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: fixed;
+    bottom: 14px;
+    left: 16px;
+    color: black;
+}
+-------------------------------------------------------
+CSS - Página inicial:
+
+O CSS da página inicial foi mais simples comparado ao CSS dos quadrinhos, mas também foi difícil, pois eu tinha dois elementos de imagem, a menina e a imagem de texto, tive que testar diversas coisas para conseguir deixa-los de um tamanho bom e também coloca-los em uma posição legal, por exemplo, um na esquerda no centro da página e o outro elemento na direita da página, só que mais para baixo. Foi um pequeno desafio divertido a se aprender e fazer. O Body{} do CSS foi o mesmo do CSS dos quadrinhos, o que eu mudei foi a imagem do fundo, utilizando uma de "Liminal Spaces", mesmo procurando e pesquisando comandos, ainda foi bem difícil. O CSS feito para a página inicial ficou assim:
+-------------------------------------------------------
+body {
+    background-image: url(Index/back.jpg);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.menina {
+    width: 500px;
+    height: 600px;
+    display: block;
+    bottom: -144px;
+    position: relative;
+    margin-left:auto;
+}
+
+.texto {
+    right: 850px;
+    top: 400px;
+    position: absolute;
+    width: 400px;
+    height: 100px;
+}
+-------------------------------------------------------
+
+Considerações finais:
+
+Gostei muito do trabalho, algo diferente, mas divertido! Sendo honesto, eu gostaria de ter feito algo melhor, mas por conta do tempo e das provas eu não consegui fazer algo muito produzido, mas eu gostei do resultado, consegui fazer um código legal e aprendi algumas coisas sobre posições, infelizmente não consegui fazer ficar bonito para celulares, talvez apenas a página inicial, os quadrinhos ficarão semelhantes ao Diário de Virginia.
+
+Espero que goste do trabalho!
+
+- Nicolas Miguel de Oliveira Silva - 1 Ano TINFEM

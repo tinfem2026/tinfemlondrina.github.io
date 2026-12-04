@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3eee6;
+    color: #333;
+}
+
+.topo {
+    background-color: #7e2924;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.topo h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.topo p {
+    font-size: 15px;
+}
+
+nav {
+    margin-top: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e8c5a9;
+}
+
+.introducao {
+    max-width: 850px;
+    margin: 35px auto 20px;
+    padding: 25px;
+    background-color: #fffdf9;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.introducao h2 {
+    color: #7e2924;
+    margin-bottom: 10px;
+}
+
+.historia {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.historia img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+.fim {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #fffdf9;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.fim h2 {
+    color: #7e2924;
+    margin-bottom: 10px;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 20px;
+    background-color: #7e2924;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.botao:hover {
+    background-color: #943d36;
+}
+
+.conteudo-relatorio {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #fffdf9;
+    border-radius: 10px;
+}
+
+.conteudo-relatorio section {
+    margin-bottom: 25px;
+}
+
+.conteudo-relatorio h2 {
+    color: #7e2924;
+    margin-bottom: 12px;
+}
+
+.conteudo-relatorio p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+footer {
+    background-color: #7e2924;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .introducao,
+    .historia,
+    .fim,
+    .conteudo-relatorio {
+        margin: 20px 12px;
+        padding: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+}

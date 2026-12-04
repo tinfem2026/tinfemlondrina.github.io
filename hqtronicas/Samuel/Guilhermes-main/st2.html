@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>...</title>
+  <link rel="stylesheet" href="st2.css">
+</head>
+<body>
+
+  <div class="galeria-wrapper">
+    
+    <button class="btn-nav btn-cima" onclick="cima()">&#10094;</button>
+
+    <div class="galeria" id="minhaGaleria">
+
+      <div class="item">
+        <img src="Captura de tela de 2026-12-03 22-34-48.png" alt="Descida pelo poço">
+      </div>
+
+      <div class="item">
+        <img src="Imagem colada.png" alt="Descida pelo poço">
+      </div>
+
+      <div class="item">
+        <img src="Imagem colada(2).png" alt="Descida pelo poço">
+      </div>
+
+      <div class="item">
+        <img src="Imagem colada(3).png" alt="Descida pelo poço">
+      </div>
+
+      <div class="item">
+        <img src="Imagem colada(4).png" alt="Descida pelo poço">
+      </div>
+      
+      <div class="item">
+        <img src="Imagem colada(5).png" alt="Descida pelo poço">
+      </div>
+      
+      <div class="item">
+        <img src="Imagem colada(6).png" alt="Descida pelo poço">
+      </div>
+      
+      <div class="item">
+        <img src="Imagem colada (7).png" alt="Descida pelo poço">
+      </div>
+
+      <div class="item">
+        <h1>
+          <a href="relatorio.html" style="color: white; font-family: monospace;">Ver Relatório</a>
+        </h1>
+      </div>
+
+    </div>
+
+
+    <button class="btn-nav btn-baixo" onclick="baixo()">&#10095;</button>
+
+  </div>
+
+  <script>
+    const galeria = document.getElementById('minhaGaleria');
+
+    //
+    function baixo() {
+      galeria.scrollBy({ top: galeria.clientHeight, behavior: 'smooth' });
+    }
+
+    //
+    function cima() {
+      galeria.scrollBy({ top: -galeria.clientHeight, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
