@@ -1,0 +1,72 @@
+body {
+    background-image: url(back.jpg);
+
+}
+
+.Quadrinho {
+    width: 100%;
+    height: 100%;
+}
+
+.Quadrinho_pe {
+    width: 100%;
+}
+
+.Quadro1{
+    width: 1823px;
+    height: 1080;
+}
+
+.Quadro2{
+    width: 1080px;
+    height: 1920px;
+}
+
+.Quadro3{
+    width: 1080px;
+    height: 1920px;
+}
+
+.Quadro4{
+    width: 1080px;
+    height: 1920px;
+}
+
+.Quadro5{
+    width: 1080px;
+    height: 1080px;
+}
+
+.Quadro6{
+    align-self: center;
+    width: 1440px;
+    height: 465px;
+}
+
+.Quadro7{
+    width: 1548px;
+    height: 990px;
+}
+
+.Quadro8{
+    width: 1440px;
+    height: 810px;
+}
+
+
+
+.canto {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: fixed;
+    bottom: 14px;
+    right: 16px;
+    color: black;
+}
+
+.outrocanto {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: fixed;
+    bottom: 14px;
+    left: 16px;
+    color: black;
+}
